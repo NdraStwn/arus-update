@@ -1,6 +1,6 @@
 {
-  "build": 3,
-  "notes": "Uji update otomatis (tidak ada perubahan tampilan)",
-  "checksum": "de2230de31cabb220e86369f572487c7fdcc42eb02220842a3c83dc026ee4d29",
-  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-3.zip"
+  "build": 5,
+  "notes": "Pasar ETH dan SOL dihapus",
+  "checksum": "812807b2753932fe0c8b8615b61461f6520a4771074db2ba9e7def16e7bb899b",
+  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-5.zip"
 }
