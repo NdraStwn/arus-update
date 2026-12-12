@@ -1,6 +1,6 @@
 {
-  "build": 6,
-  "notes": "Absorpsi lebih selektif + keterangan Kesimpulan",
-  "checksum": "8e4c37d0b29efad3193f42fc4a759b1863e1557dd8dd37fc79c377a14a072ae4",
-  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-6.zip"
+  "build": 7,
+  "notes": "Layar penuh (heatmap, footprint, candle), timeframe, putar landscape, gelembung di footprint",
+  "checksum": "fb235a4e03c9de96c2bee4914f4f7edf0c74a751520e26e101c5a082fd7371ee",
+  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-7.zip"
 }
