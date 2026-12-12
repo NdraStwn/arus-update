@@ -1,6 +1,6 @@
 {
-  "build": 2,
-  "notes": "Agenda ekonomi + kalender + ringkasan berita",
-  "checksum": "918ccbc4b5cf42987bf22db51e9e5e39e13732e4946ea45ac5b9c660feebb4f8",
-  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-2.zip"
+  "build": 3,
+  "notes": "Uji update otomatis (tidak ada perubahan tampilan)",
+  "checksum": "de2230de31cabb220e86369f572487c7fdcc42eb02220842a3c83dc026ee4d29",
+  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-3.zip"
 }
