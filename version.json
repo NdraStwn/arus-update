@@ -1,6 +1,6 @@
 {
-  "build": 7,
-  "notes": "Layar penuh (heatmap, footprint, candle), timeframe, putar landscape, gelembung di footprint",
-  "checksum": "fb235a4e03c9de96c2bee4914f4f7edf0c74a751520e26e101c5a082fd7371ee",
-  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-7.zip"
+  "build": 8,
+  "notes": "Navigasi seperti MT5: geser bebas, cubit dua jari, seret sumbu harga",
+  "checksum": "052d496b635797c3f338da918ca17796e69b361d6c0b9c321c2a3f711c880b86",
+  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-8.zip"
 }
