@@ -1,6 +1,6 @@
 {
-  "build": 18,
-  "notes": "Sesi pasar & cek 4 strategi (SnR, Tren+PA, S&D/SMC, Order flow)",
-  "checksum": "dd16a9fcab09177f9d59e835ecdca4ce41179cb9be55d04f67e433e6ea6240fd",
-  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-18.zip"
+  "build": 19,
+  "notes": "Perbaikan: menu timeframe strategi tidak lagi keluar layar",
+  "checksum": "0a5549dee086cf00f4a01afa4bb4bbca461b42d1a1be4414f14301db1330eb2c",
+  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-19.zip"
 }
