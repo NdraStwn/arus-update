@@ -1,6 +1,6 @@
 {
-  "build": 10,
-  "notes": "Tampilan baru: tema Arang, aksen merah, huruf Zen Kaku",
-  "checksum": "618a8331236f6f639361b9916fa6a2ec6d516789300cf48efd5581bf2868ca65",
-  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-10.zip"
+  "build": 11,
+  "notes": "Tampilan baru: Kokpit sekilas, menu 3 tab (Pasar, Ringkasan, Berita)",
+  "checksum": "a776d7e33860db97227d751f9a79b971b9fecd69c58c8cbe2512e160d1630cf6",
+  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-11.zip"
 }
