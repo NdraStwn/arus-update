@@ -1,6 +1,6 @@
 {
-  "build": 12,
-  "notes": "Perbaikan: tren & sinyal harian emas di Ringkasan kini tampil",
-  "checksum": "6cf05428c99898076d67e4dc6181b4a79d1573f33b3778330babdb139775da84",
-  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-12.zip"
+  "build": 13,
+  "notes": "Lebih ringan & hemat baterai, header tidak terpotong, label chart candle lebih jelas",
+  "checksum": "372a757ae2286321a505a520e00db1a6a3aa2a62376a98df7eba07e94357a2f8",
+  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-13.zip"
 }
