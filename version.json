@@ -1,6 +1,6 @@
 {
-  "build": 15,
-  "notes": "Label harga rapi, label chart tidak bertumpuk, kokpit bisa diringkas satu baris",
-  "checksum": "76de5dbaa1af60d60855b9594b444f4fb1cef97b61737ef4feb93272cb967c81",
-  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-15.zip"
+  "build": 16,
+  "notes": "Tampilan baru tema Laut: ungu, huruf bulat, ombak & gelembung",
+  "checksum": "2d2bca5b01751db5d5cb562a263062743783459bb3bcee50565895bbf688b515",
+  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-16.zip"
 }
