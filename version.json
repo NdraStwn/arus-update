@@ -1,6 +1,6 @@
 {
-  "build": 14,
-  "notes": "Hitung mundur tutup candle di chart Candle & Footprint",
-  "checksum": "3775f74b5d9067960fb28bdeef09863872d0ee9942b87770dc0d9981611cb79c",
-  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-14.zip"
+  "build": 15,
+  "notes": "Label harga rapi, label chart tidak bertumpuk, kokpit bisa diringkas satu baris",
+  "checksum": "76de5dbaa1af60d60855b9594b444f4fb1cef97b61737ef4feb93272cb967c81",
+  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-15.zip"
 }
