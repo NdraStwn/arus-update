@@ -1,6 +1,6 @@
 {
-  "build": 11,
-  "notes": "Tampilan baru: Kokpit sekilas, menu 3 tab (Pasar, Ringkasan, Berita)",
-  "checksum": "a776d7e33860db97227d751f9a79b971b9fecd69c58c8cbe2512e160d1630cf6",
-  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-11.zip"
+  "build": 12,
+  "notes": "Perbaikan: tren & sinyal harian emas di Ringkasan kini tampil",
+  "checksum": "6cf05428c99898076d67e4dc6181b4a79d1573f33b3778330babdb139775da84",
+  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-12.zip"
 }
