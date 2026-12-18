@@ -1,6 +1,6 @@
 {
-  "build": 19,
-  "notes": "Perbaikan: menu timeframe strategi tidak lagi keluar layar",
-  "checksum": "0a5549dee086cf00f4a01afa4bb4bbca461b42d1a1be4414f14301db1330eb2c",
-  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-19.zip"
+  "build": 20,
+  "notes": "Candle heatmap tidak terputus lagi; Mode Pro di laptop",
+  "checksum": "3c6c7d5a4bd51dd74c65837da2ceb02e3e6862f5b1af1442e59050fd1cc8dd1c",
+  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-20.zip"
 }
