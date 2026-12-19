@@ -1,6 +1,6 @@
 {
-  "build": 23,
-  "notes": "Pasar Emas (PAXG) diganti Nasdaq 100 (QQQUSDT Perp). Angka CVD di tabel footprint lebih teliti.",
-  "checksum": "58b04b4b3068be7ae93f3d0d0defee4f05d6d6ee3111db3a01ca0a9f0272daf9",
-  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-23.zip"
+  "build": 24,
+  "notes": "Nasdaq dihapus. Pasar Emas kini satu saja: pakai XAUUSDT.P dan otomatis pindah ke PAXG kalau Binance Futures diblokir, lalu kembali sendiri.",
+  "checksum": "8382cb606d84542ce763254196a97369b6ecf83a1921d0503d5dc0c964df3407",
+  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-24.zip"
 }
