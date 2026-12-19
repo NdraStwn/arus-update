@@ -1,6 +1,6 @@
 {
-  "build": 21,
-  "notes": "Setelan mode Candle: SMC, VWAP+Fib+CVD, Volume Profile (AMT)",
-  "checksum": "6779d7ec247e264f67e8fc669575a6dfc79389ce78104e940120d8e7607fdcef",
-  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-21.zip"
+  "build": 22,
+  "notes": "Fokus orderflow: footprint lebar dengan tabel Delta/Volume/Transaksi/CVD, heatmap 15 menit, Chart SMC + profil volume, CVD & transaksi besar, tema Terminal. Kokpit & strategi dihapus.",
+  "checksum": "f63fc7fd752c7b572120cddc42e4f8625a85ad35860f4f1640820fd88fa04de8",
+  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-22.zip"
 }
