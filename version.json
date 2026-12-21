@@ -1,6 +1,6 @@
 {
-  "build": 27,
-  "notes": "Emas tidak lagi pindah ke PAXG karena gangguan koneksi sesaat.",
-  "checksum": "d877c43c266cb56f4192156e50e9b671620ce50f9196b3674ab63314b6071cce",
-  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-27.zip"
+  "build": 28,
+  "notes": "Mode ringkas di Heatmap (Lapisan): candle + DOM + zona HVN + lingkaran absorpsi.",
+  "checksum": "de0d6e54b9882172d683d4bdfbf50534db0edb3b7ddebd2cda2745bf3e4fbfcc",
+  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-28.zip"
 }
