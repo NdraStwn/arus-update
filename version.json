@@ -1,6 +1,6 @@
 {
-  "build": 30,
-  "notes": "Footprint: zona stacked imbalance (SI). Tape: kecepatan transaksi/detik + tanda Ngebut. Heatmap: DOM tangga angka (terjadi | antrean) per harga.",
-  "checksum": "81977451c37b210a06fab2ad735231b341e8120ef7efb0adb18bf271f5be641a",
-  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-30.zip"
+  "build": 31,
+  "notes": "Kembali ke tampilan sebelumnya (isi build 29). Perubahan build 30 dibatalkan.",
+  "checksum": "8c021b4ded6a7539b3343500197e22f603541ca18748e3e813649dfa6e6ae7db",
+  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-31.zip"
 }
