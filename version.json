@@ -1,6 +1,6 @@
 {
-  "build": 25,
-  "notes": "Heatmap lebih rapi: candle selalu terlihat di atas gelembung, gelembung yang menumpuk digabung.",
-  "checksum": "e0c5d4a249913f0f7cfc38c1fcc7854bb29537de569588e9888f7b2fdd693fac",
-  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-25.zip"
+  "build": 26,
+  "notes": "Penanda sesi pasar (Asia/London/New York) di bar atas untuk layar lebar.",
+  "checksum": "98bfe6b74300720b34be6d75b73ddda944a79760aa75eb805f72d7bea046f371",
+  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-26.zip"
 }
