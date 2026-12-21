@@ -1,6 +1,6 @@
 {
-  "build": 26,
-  "notes": "Penanda sesi pasar (Asia/London/New York) di bar atas untuk layar lebar.",
-  "checksum": "98bfe6b74300720b34be6d75b73ddda944a79760aa75eb805f72d7bea046f371",
-  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-26.zip"
+  "build": 27,
+  "notes": "Emas tidak lagi pindah ke PAXG karena gangguan koneksi sesaat.",
+  "checksum": "d877c43c266cb56f4192156e50e9b671620ce50f9196b3674ab63314b6071cce",
+  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-27.zip"
 }
