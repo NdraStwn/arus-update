@@ -1,6 +1,6 @@
 {
-  "build": 31,
-  "notes": "Kembali ke tampilan sebelumnya (isi build 29). Perubahan build 30 dibatalkan.",
-  "checksum": "8c021b4ded6a7539b3343500197e22f603541ca18748e3e813649dfa6e6ae7db",
-  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-31.zip"
+  "build": 32,
+  "notes": "Tampilan baru: DOM, tape, statistik, footprint dengan profil volume, dan tema terang/gelap",
+  "checksum": "233f1f15d74456bcdbb6963216cae4ca09700f2f87a92bf56421dc352ce5cc0f",
+  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-32.zip"
 }
