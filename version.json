@@ -1,6 +1,6 @@
 {
-  "build": 33,
-  "notes": "Perbaikan: XAU dan BTC kembali Live sendiri setelah mode cadangan",
-  "checksum": "f6440039562fbbcc989cb44c492deaf18c0aefc962ca61a7094dce12f44df4ab",
-  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-33.zip"
+  "build": 34,
+  "notes": "Huruf dan angka lebih tajam di semua grafik, angka 0 sekarang polos, dan teks redup lebih terang",
+  "checksum": "2b957b8a4ce73fc25d714a8efd18b23c4f7050db6bfaeedc1f6a5e5e4da4f796",
+  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-34.zip"
 }
