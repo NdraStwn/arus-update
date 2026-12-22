@@ -1,6 +1,6 @@
 {
-  "build": 32,
-  "notes": "Tampilan baru: DOM, tape, statistik, footprint dengan profil volume, dan tema terang/gelap",
-  "checksum": "233f1f15d74456bcdbb6963216cae4ca09700f2f87a92bf56421dc352ce5cc0f",
-  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-32.zip"
+  "build": 33,
+  "notes": "Perbaikan: XAU dan BTC kembali Live sendiri setelah mode cadangan",
+  "checksum": "f6440039562fbbcc989cb44c492deaf18c0aefc962ca61a7094dce12f44df4ab",
+  "url": "https://raw.githubusercontent.com/NdraStwn/arus-update/main/bundles/arus-33.zip"
 }
